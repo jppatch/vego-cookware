@@ -1,0 +1,17 @@
+
+<!doctype html><html><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1">
+<title>VEGO COOKWARE - Coming Soon</title>
+<style>
+body{margin:0;font-family:Arial;background:#000;color:#fff;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.8)),url('background.jpg') center/cover;height:100vh;display:flex;align-items:center;justify-content:center}
+.c{padding:50px;border:1px solid #caa84a;border-radius:18px;background:rgba(0,0,0,.45);text-align:center;animation:f 1.2s}.logo{font-size:54px;color:#d4af37;font-weight:bold}.t{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}.b{border:1px solid #d4af37;padding:15px;width:90px;border-radius:10px}span{font-size:30px;color:#d4af37;font-weight:bold}@keyframes f{from{opacity:0;transform:translateY(25px)}to{opacity:1}}
+</style></head><body><div class=c><div class=logo>VEGO COOKWARE</div><h2>COMING SOON</h2><p>Premium cookware experience launching soon.</p><div class=t>
+<div class=b><span id=d></span><br>Days</div><div class=b><span id=h></span><br>Hours</div><div class=b><span id=m></span><br>Minutes</div><div class=b><span id=s></span><br>Seconds</div></div></div>
+<script>
+const end=new Date();end.setMonth(end.getMonth()+3);
+setInterval(()=>{let x=end-new Date();if(x<0)x=0;
+d.textContent=Math.floor(x/86400000);
+h.textContent=Math.floor(x%86400000/3600000);
+m.textContent=Math.floor(x%3600000/60000);
+s.textContent=Math.floor(x%60000/1000);
+},1000);
+</script></body></html>
